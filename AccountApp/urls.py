@@ -23,5 +23,7 @@ urlpatterns = [
 
     path('logout/', LogoutView.as_view(), name='logout'),
 
+    path('patients/register', PatientCreationForm.as_view(), name='Patient_register')
+
 
 ]
